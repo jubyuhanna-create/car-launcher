@@ -28,7 +28,7 @@ PY
 )
 log "  Start at: $xy"
 # color dots sit in one row above Start: tap the second one
-if [ -n "$xy" ]; then sh input tap 418 469; sleep 2; shot 2_color_black; sh input tap $xy; fi
+if [ -n "$xy" ]; then if [ -z "$COLOR" ]; then sh input tap 418 469; sleep 2; shot 2_color_black; fi; sh input tap $xy; fi
 sleep 6
 log "  cars on screen: $(sh ls /data/data/$PKG/files/cars | tr '\n' ' ')"
 log "  frames: $(sh ls /data/data/$PKG/files/cars/*/spin 2>/dev/null | wc -l)"

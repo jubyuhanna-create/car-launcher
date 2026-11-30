@@ -97,7 +97,7 @@ jobs:
           ram-size: 2048M
           emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -no-snapshot -camera-back none -skin 1024x600
           disable-animations: false
-          script: bash .github/customer_test.sh
+          script: COLOR=${{ inputs.color }} bash .github/customer_test.sh
       - name: Save test screenshots to the customer-test branch
         if: ${{ always() && inputs.test }}
         run: |

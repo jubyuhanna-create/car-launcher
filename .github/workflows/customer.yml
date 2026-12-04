@@ -8,7 +8,7 @@ on:
         required: true
         default: superb
         type: choice
-        options: [superb, swift, octavia, corolla, golfgti, polo, ibiza, leon]
+        options: [superb, swift, ibiza4, octavia, corolla, golfgti, polo, ibiza, leon]
       color:
         description: "Color shown first (white, black, graphite, silver, red, blue, navy). Optional"
         required: false
